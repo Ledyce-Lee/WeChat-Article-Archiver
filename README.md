@@ -1,8 +1,8 @@
 # 微信文章保存助手 · WeChat Article Archiver
 
-**仅供个人研究使用，不得用于爬虫、自动化采集或商业用途，请遵守平台规则**。
-
 在 Chrome 中将微信公众号文章保存为 PDF、Markdown 媒体包或离线 HTML。支持微信原文、Alpha派文章详情页和公众号主页。文件在浏览器本地生成。
+
+仅供个人研究使用，不得用于爬虫、自动化采集或商业用途，请遵守平台规则。
 
 **[安装或更新脚本](https://raw.githubusercontent.com/Ledyce-Lee/WeChat-Archive/main/WeChat-Archive.user.js)**　[反馈问题](https://github.com/Ledyce-Lee/WeChat-Archive/issues)
 
@@ -15,7 +15,7 @@
 | 当前位置 | 操作 |
 | --- | --- |
 | 微信原文 | 选择格式和保存范围，点击保存。需要可复制的 PDF 文字时，选择「打开打印」，再另存为 PDF。 |
-| Alpha派文章详情页 | 选择格式，点击下载。 |
+| Alpha派公众号文章详情页 | 选择格式，点击下载。 |
 | Alpha派公众号主页 | 搜索或勾选已加载的文章，点击「下载所选」。如需更早的文章，请在主页手动向下滚动。 |
 | 已有多条微信链接 | 在微信原文页展开「批量下载」，每行粘贴一个链接，点击「导入链接」后确认下载。 |
 
@@ -33,8 +33,8 @@
 
 若约15秒后任务已暂停，完成验证后在微信原文页打开下载面板，选择「从本页继续下载」。找不到原文页时，可在发起页点击「打开待处理原文」。如微信提示访问过于频繁，请停止操作，稍后再试。
 
-## 隐私与致谢
+## 隐私
 
-脚本只读取 Alpha派页面已加载的文章列表和详情，不自动翻页。设置、待处理链接和下载结果保存在 Tampermonkey 本地存储中。请只保存你有权使用的内容。
+脚本只读取 Alpha派页面已加载的文章列表和详情。全部设置、待处理链接和下载结果保存在 Tampermonkey 本地存储中，可放心使用。
 
-脚本内置 [Turndown](https://github.com/mixmark-io/turndown) 和 [JSZip](https://github.com/Stuk/jszip)，许可声明见源码。实现参考了 [midasism 的微信文章下载脚本](https://github.com/midasism/awesome-tampermonkey-script) 和 [微信公众正文媒体下载器](https://greasyfork.org/scripts/543678)。
+脚本内置 [Turndown](https://github.com/mixmark-io/turndown) 和 [JSZip](https://github.com/Stuk/jszip)，许可声明见源码。
